@@ -30,8 +30,8 @@ toujours le même :
 3. une PR, poussée mais **jamais fusionnée** par Claude ;
 4. Jimmy vérifie la preview Vercel, puis fusionne lui-même.
 
-Après fusion : revenir sur `main`, `git pull`, supprimer la branche locale — et
-la distante seulement si c'est demandé, GitHub la supprimant souvent tout seul.
+Après fusion : voir « Après chaque PR fusionnée » ci-dessous. La branche
+distante sur GitHub ne se supprime que si Jimmy le demande.
 
 ### Après chaque PR fusionnée
 
