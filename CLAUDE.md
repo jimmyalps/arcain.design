@@ -33,6 +33,19 @@ toujours le même :
 Après fusion : revenir sur `main`, `git pull`, supprimer la branche locale — et
 la distante seulement si c'est demandé, GitHub la supprimant souvent tout seul.
 
+### Après chaque PR fusionnée
+
+Jimmy fusionne en merge commit et supprime souvent la branche sur GitHub. Dès
+qu'il dit que c'est fusionné, ou au début de la session suivante :
+
+1. repasser sur `main`, puis `git pull` ;
+2. `git fetch --prune`, pour retirer les branches distantes supprimées sur
+   GitHub ;
+3. supprimer avec `git branch -d` toutes les branches locales déjà fusionnées
+   dans `main` — **jamais `main`, jamais `-D`**.
+
+S'il reste une branche non fusionnée, ne pas la supprimer et le signaler.
+
 ### Un chantier par branche
 
 Une branche, un sujet. Ne pas mélanger une montée de version avec une correction
